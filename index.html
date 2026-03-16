@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Franthesa</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="hero" id="accueil">
+        <div class="card">
+            <div class="profile">
+                <img src="image de thesa.jpeg" alt="Franthesa Katekesha">
+            </div>
+            <h1>Franthesa Katekesha</h1>
+            <p class="presentation">Étudiante en Informatique & Intelligence Artificielle</p>
+            <p class="subtitle">Bienvenue dans mon portfolio</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="qui-suis-je">
+            <h2>Qui suis-je ?</h2>
+            <p>
+                Étudiante en informatique, précisément en intelligence artificielle.
+                Passionnée par l’apprentissage des nouvelles technologies.
+                J’aime trouver des solutions à différents types de problèmes grâce à la technologie.
+            </p>
+        </section>
+
+        <section id="interets">
+            <h2>Centres d’intérêt</h2>
+            <div class="skills">
+                <div class="skill">✨ Apprendre des nouvelles technologies</div>
+                <div class="skill">📸 Découvrir des nouvelles cultures</div>
+                <div class="skill">🌿 Design Web</div>
+            </div>
+        </section>
+
+        <section id="objectifs">
+            <h2>Objectifs</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Data Scientist</h3>
+                    <p>Analyser les données pour prédire le futur.</p>
+                </div>
+                <div class="project">
+                    <h3>Développement Web</h3>
+                    <p>Créer des interfaces modernes et fluides.</p>
+                </div>
+                <div class="project">
+                    <h3>Utilité</h3>
+                    <p>Réaliser des projets qui ont un impact réel.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-moi</h2>
+            <form action="contact.php" method="POST">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+
+                <button type="submit">Envoyer le message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact : Franthesatshim@gmail.com</p>
+        <p>© 2026 - Portfolio Franthesa</p>
+    </footer>
+
+</body>
+
+</html>
